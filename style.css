@@ -1,0 +1,83 @@
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+.main{
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ gap: 10px;
+ position: relative;
+ height: 100vh;
+}
+.main .btn{
+ height: 30px;
+ padding: 5px;
+ border-radius: 50px;
+ border: none;
+ background-color: rgb(3, 172, 161);
+ color: white;
+}
+.main .btn:hover{
+  background-color: rgb(9, 124, 116);
+  cursor: pointer;
+
+}
+.input{
+ height: 40px;
+ padding: 10px;
+ border: none;
+ border-radius: 50px;
+}
+.input:focus{
+ border: none;
+ outline: none;
+}
+.design{
+background-color: red;
+height: 47px;
+display: flex;
+justify-content: center;
+align-items: center;
+padding:0 4px;
+z-index: 1;
+border-radius: 50px;
+background: linear-gradient(
+ 45deg, red,green,blue,red
+);
+background-size: 400% 400%;
+animation: glowing 4s linear infinite;
+}
+@keyframes glowing{
+ 0%{
+  background-position: 0 50%;
+ }
+ 100%{
+  background-position: 100% 50%;
+ }
+}
+.ans{
+  display: none;
+ padding: 10px;
+ overflow: hidden;
+ overflow: auto;
+ height: 100px;
+ border-radius: 50px;
+ box-shadow: 0 0 10px rgba(0, 0, 0, 0.325);
+}
+.please{
+ padding: 10px;
+ box-shadow: 0 0 10px rgba(0, 0, 0, 0.361);
+  position: absolute;
+  border-radius: 50px;
+ top: 60%;
+ display: none;
+ right: 23%;
+}
+@media screen and (max-width : 520px){
+  .please{
+    top: 75%;
+  }
+}
